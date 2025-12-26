@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Page</title>
+  <link rel="stylesheet" href="index.css" />
+  <link rel ="admin.html" href="admin.css"/>
+</head>
+<body>
+  <header>
+    <h1>Loan Management System</h1>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="admin.html">Admin</a>
+      <a href="lender.html">Lender</a>
+      <a href="borrower.html">Borrower</a>
+      <a href="analyst.html">Financial Analyst</a>
+    </nav>
+  </header>
+  <section class="intro">
+    <h2>About the Project</h2>
+    <p>
+      The Loan Management System is a web-based application designed to simplify
+      the process of loan issuance, repayment tracking, and financial analysis. 
+      It provides a secure and efficient way for lenders and borrowers to manage loans, 
+      ensuring transparency and accuracy in every transaction.
+    </p>
+  </section>
+  <section class="login">
+    <div class="container">
+      <h2>Login</h2>
+      <form>
+        <div class="input-box">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" placeholder="Enter your username" required />
+        </div>
+        <div class="input-box">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter your password" required />
+        </div>
+        <button type="submit" class="btn">Login</button>
+        <div class="register">
+          <p>Don't have an account? <a href="#">Register here</a></p>
+        </div>
+      </form>
+    </div>
+  </section>
+  <footer>Designed by Team</footer>
+</body>
+</html>

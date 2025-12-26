@@ -1,0 +1,107 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(to right, #90caf9, #64b5f6);
+  display: flex;
+  flex-direction: column;
+}
+header {
+  background-color: #033860;
+  color: white;
+  text-align: center;
+  padding: 12px 0;
+}
+header h1 {
+  margin: 5px 0;
+  font-size: 28px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: 600;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+nav a:hover {
+  color: #6b9eb1;
+}
+nav a.active {
+  text-decoration: underline;
+}
+.intro {
+  text-align: center;
+  background-color: #e3f2fd;
+  margin: 20px auto;
+  padding: 20px 40px;
+  border-radius: 10px;
+  width: 70%;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+.intro h2 {
+  color: #003366cc;
+  margin-bottom: 10px;
+}
+.intro p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+.tools {
+  flex: 1;
+  display: flex;
+  align-items: center;        
+  justify-content: center;    
+  padding: 20px;
+}
+.container {
+  background: #bd781ecc;
+  padding: 40px 30px;
+  border-radius: 15px;
+  width: 400px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.container h2 {
+  margin-bottom: 25px;
+  color: white;
+  font-size: 22px;
+}
+.loanServices {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.loanServices .btn {
+  width: 80%;
+  max-width: 280px;
+  padding: 12px;
+  background: rgb(133, 205, 230);
+  color: #003366;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.loanServices .btn:hover {
+  background: rgb(7, 82, 107);
+  color: white;
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+footer {
+  background-color: rgb(4, 65, 102);
+  color: white;
+  text-align: center;
+  padding: 12px 0;
+  font-size: 14px;
+  width: 100%;
+}
